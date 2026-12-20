@@ -22,7 +22,7 @@ You sign in with a Google account. You are responsible for the security of that 
 
 You add a friend by sending a friend request to the email address they use for Divy. They receive an email and can accept or decline it. Only friends can be added to a Space.
 
-The person who creates a Space owns it: they can rename it, add or remove members, and delete it. Every member can add expenses and record payments in it, and members can leave it.
+The person who creates a Space owns it: they can rename it, add or remove members, and delete it. Every member can add expenses and record payments in it, and members can leave it. A member can only leave or be removed, and a Space can only be deleted, once the balances involved are settled.
 
 You can include someone who does not use Divy in a split by adding them as a participant. Only add a participant with that person's agreement.
 
@@ -73,7 +73,7 @@ Please export anything you cannot afford to lose. You can export a Space's expen
 
 ## Ending your use of Divy
 
-You can stop using Divy whenever you like, and you can delete your account from Account Settings in the app. Deletion cannot be undone, so settle up any balances first.
+You can stop using Divy whenever you like, and you can delete your account from the Account screen in the app. Deletion cannot be undone, so settle up any balances first.
 
 We may suspend or terminate your access if you breach these terms, if we are required to by law, or if we discontinue the service.
 
