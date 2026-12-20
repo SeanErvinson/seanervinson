@@ -9,6 +9,9 @@ export default defineConfig(
       enabled: false,
     },
     integrations: [tailwind()],
+    redirects: {
+      '/privacy-policy/shuttle-waddle': '/apps/shuttle-waddle/privacy',
+    },
   }, // your configuration options here...
   // https://docs.astro.build/en/reference/configuration-reference/
 );
